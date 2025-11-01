@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Techglass • Login</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <!-- Pixels decorativos -->
+  <div class="pixels">
+    <div class="side left">
+      <div class="px"></div><div class="px emph"></div><div class="px"></div><div class="px"></div>
+      <div class="px"></div><div class="px"></div><div class="px emph"></div><div class="px"></div>
+    </div>
+    <div class="side right">
+      <div class="px"></div><div class="px"></div><div class="px emph"></div>
+      <div class="px emph"></div><div class="px"></div><div class="px"></div>
+      <div class="px"></div><div class="px emph"></div><div class="px"></div>
+    </div>
+  </div>
+
+  <!-- Blobs de luz -->
+  <div class="blobs">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+  </div>
+
+  <!-- Cartão de login/cadastro -->
+  <main class="wrap">
+    <section class="card">
+      <div class="panel panel--left">
+        <h2>BEM-VINDO</h2>
+        <h3>Novo Cadastro</h3>
+        <p>Crie sua conta para começar a usar a plataforma Techglass.</p>
+        <button class="btn create">Criar conta</button>
+      </div>
+
+      <div class="panel panel--right">
+        <h2>FAÇA LOGIN</h2>
+        <h3>Entre na sua conta</h3>
+        <form id="loginForm">
+          <div class="field">
+            <input type="text" placeholder="Usuário" required>
+          </div>
+          <div class="field">
+            <input type="password" placeholder="Senha" required>
+          </div>
+          <div class="options">
+            <label><input type="checkbox"> Lembrar</label>
+            <a href="#">Esqueceu a senha?</a>
+          </div>
+          <button type="submit" class="btn enter">Entrar</button>
+          <p class="small">Use suas credenciais corporativas</p>
+        </form>
+      </div>
+    </section>
+
+    <footer>© Techglass — Inovação com Transparência</footer>
+  </main>
+
+  <script src="login.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Techglass • Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+  <!-- pixels decorativos -->
+  <div class="pixels">
+    <div class="side left">
+      <div class="px"></div><div class="px emph"></div><div class="px"></div><div class="px"></div>
+      <div class="px"></div><div class="px"></div><div class="px emph"></div><div class="px"></div>
+      <div class="px"></div><div class="px"></div><div class="px"></div><div class="px"></div>
+    </div>
+    <div class="side right">
+      <div class="px"></div><div class="px"></div><div class="px emph"></div>
+      <div class="px emph"></div><div class="px"></div><div class="px"></div>
+      <div class="px"></div><div class="px emph"></div><div class="px"></div>
+    </div>
+  </div>
+
+  <!-- blobs com fade -->
+  <div class="blobs">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+  </div>
+
+  <div class="container">
+    <!-- Topo -->
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Techglass">
+        <img src="assets/logo-techglass.png" alt="Techglass logo">
+      </a>
+
+      <form class="search" id="searchForm" role="search">
+        <input type="search" placeholder="Pesquisa" aria-label="Pesquisa">
+        <button type="submit">Buscar</button>
+      </form>
+
+      <nav class="nav">
+        <a class="btn login" href="login.html">Desconectar</a>
+      </nav>
+    </header>
+
+    <!-- Conteúdo principal: layout igual ao seu desenho -->
+    <section class="grid">
+      <!-- Coluna esquerda -->
+      <div class="left">
+        <div class="panel">
+          <div class="mirror">
+            <img src="assets/espelho.jpg" alt="Imagem de espelho">
+          </div>
+          <div class="tag">Espelhados</div>
+        </div>
+      </div>
+
+      <!-- Coluna direita -->
+      <aside class="stack">
+        <article class="card">
+          <figure class="card__media">
+            <img src="assets/vidraceiro.jpg" alt="Vidraceiro trabalhando">
+          </figure>
+          <div class="card__fade"></div>
+          <div class="card__content">
+            <h3>Mão de Obra</h3>
+            <a class="pill" href="#" onclick="return goPro();">Ver profissionais</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <figure class="card__media">
+            <img src="assets/loja-vidro.jpg" alt="Loja de vidraçaria">
+          </figure>
+          <div class="card__fade"></div>
+          <div class="card__content">
+            <h3>Vidraçarias</h3>
+            <a class="pill" href="#" onclick="return goStores();">Encontrar lojas</a>
+          </div>
+        </article>
+      </aside>
+    </section>
+  </div>
+
+  <script src="home.js"></script>
+</body>
+</html>
